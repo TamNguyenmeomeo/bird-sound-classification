@@ -1,11 +1,3 @@
----
-title: Bird Sound Classification
-emoji: 🦅
-colorFrom: green
-colorTo: blue
-sdk: docker
-pinned: false
----
 
 # 🦅 Environmental Bird Sound Classification System - AI Bird Classifier
 
