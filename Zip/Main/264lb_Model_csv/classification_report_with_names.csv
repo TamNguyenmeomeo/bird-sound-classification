@@ -1,0 +1,268 @@
+label,primary_label,common_name,scientific_name,precision,recall,f1-score,support,Cột 1
+0,abethr1,African Bare-eyed Thrush,Turdus tephronotus,0,0.989,0.989,0.989,88
+1,abhori1,African Black-headed Oriole,Oriolus larvatus,1,0.954,0.964,0.959,1124
+2,abythr1,Abyssinian Thrush,Turdus abyssinicus,2,0.957,0.892,0.923,250
+3,afbfly1,African Blue Flycatcher,Elminia longicauda,3,0.923,0.96,0.941,150
+4,afdfly1,African Dusky Flycatcher,Muscicapa adusta,4,0.959,0.989,0.974,188
+5,afecuc1,African Emerald Cuckoo,Chrysococcyx cupreus,5,0.974,0.97,0.972,660
+6,affeag1,African Fish-Eagle,Haliaeetus vocifer,6,0.948,0.976,0.962,167
+7,afgfly1,African Gray Flycatcher,Bradornis microrhynchus,7,0.949,1.0,0.974,37
+8,afghor1,African Gray Hornbill,Lophoceros nasutus,8,0.956,0.96,0.958,502
+9,afmdov1,Mourning Collared-Dove,Streptopelia decipiens,9,0.963,0.913,0.937,286
+10,afpfly1,African Paradise-Flycatcher,Terpsiphone viridis,10,0.938,0.951,0.944,742
+11,afpkin1,African Pygmy Kingfisher,Ispidina picta,11,1.0,1.0,1.0,2
+12,afpwag1,African Pied Wagtail,Motacilla aguimp,12,0.949,0.954,0.951,582
+13,afrgos1,African Goshawk,Accipiter tachiro,13,0.969,0.98,0.974,506
+14,afrgrp1,African Green-Pigeon,Treron calvus,14,0.935,0.991,0.963,117
+15,afrjac1,African Jacana,Actophilornis africanus,15,0.961,0.993,0.977,150
+16,afrthr1,African Thrush,Turdus pelios,16,0.966,0.971,0.968,521
+17,amesun2,Amethyst Sunbird,Chalcomitra amethystina,17,0.968,0.852,0.906,324
+18,augbuz1,Augur Buzzard,Buteo augur,18,0.929,1.0,0.963,39
+19,bagwea1,Baglafecht Weaver,Ploceus baglafecht,19,0.959,0.983,0.971,118
+20,barswa,Barn Swallow,Hirundo rustica,20,0.936,0.968,0.952,3695
+21,bawhor2,Black-and-white-casqued Hornbill,Bycanistes subcylindricus,21,0.966,0.9,0.932,349
+22,bawman1,Black-and-white Mannikin,Spermestes bicolor,22,1.0,1.0,1.0,35
+23,bcbeat1,Blue-cheeked Bee-eater,Merops persicus,23,0.968,0.9,0.933,439
+24,beasun2,Beautiful Sunbird,Cinnyris pulchellus,24,0.942,0.927,0.934,246
+25,bkctch1,Black-crowned Tchagra,Tchagra senegalus,25,0.91,0.952,0.93,784
+26,bkfruw1,Black-faced Rufous-Warbler,Bathmocercus rufus,26,0.995,0.989,0.992,189
+27,blacra1,Black Crake,Zapornia flavirostra,27,0.962,0.908,0.934,414
+28,blacuc1,Black Cuckoo,Cuculus clamosus,28,0.97,0.968,0.969,563
+29,blakit1,Black Kite,Milvus migrans,29,0.925,0.959,0.941,1918
+30,blaplo1,Blacksmith Lapwing,Vanellus armatus,30,0.996,0.925,0.959,294
+31,blbpuf2,Black-backed Puffback,Dryoscopus cubla,31,0.957,0.943,0.95,964
+32,blcapa2,Black-collared Apalis,Oreolais pulcher,32,0.979,1.0,0.989,139
+33,blfbus1,Black-fronted Bushshrike,Telophorus nigrifrons,33,0.983,0.91,0.945,321
+34,blhgon1,Black-headed Gonolek,Laniarius erythrogaster,34,0.968,0.956,0.962,158
+35,blhher1,Black-headed Heron,Ardea melanocephala,35,0.976,1.0,0.988,81
+36,blksaw1,Black Sawwing,Psalidoprocne pristoptera,36,0.975,1.0,0.987,39
+37,blnmou1,Blue-naped Mousebird,Urocolius macrourus,37,0.956,0.956,0.956,204
+38,blnwea1,Black-necked Weaver,Ploceus nigricollis,38,0.978,0.989,0.984,92
+39,bltapa1,Black-throated Apalis,Apalis jacksoni,39,0.958,1.0,0.978,68
+40,bltbar1,Black-throated Barbet,Tricholaema melanocephala,40,1.0,1.0,1.0,34
+41,bltori1,Black-tailed Oriole,Oriolus percivali,41,0.975,0.983,0.979,119
+42,blwlap1,Black-winged Lapwing,Vanellus melanopterus,42,0.959,1.0,0.979,70
+43,brcale1,Brown-chested Alethe,Chamaetylas poliocephala,43,0.986,1.0,0.993,70
+44,brcsta1,Bristle-crowned Starling,Onychognathus salvadorii,44,1.0,1.0,1.0,32
+45,brctch1,Brown-crowned Tchagra,Tchagra australis,45,0.886,0.859,0.872,361
+46,brcwea1,Brown-capped Weaver,Ploceus insignis,46,1.0,1.0,1.0,9
+47,brican1,Brimstone Canary,Crithagra sulphurata,47,0.973,0.958,0.966,191
+48,brobab1,Brown Babbler,Turdoides plebejus,48,0.933,0.938,0.935,177
+49,broman1,Bronze Mannikin,Spermestes cucullata,49,0.961,0.928,0.944,236
+50,brosun1,Bronze Sunbird,Nectarinia kilimensis,50,0.919,0.963,0.94,164
+51,brrwhe3,Kikuyu White-eye,Zosterops kikuyuensis,51,0.958,1.0,0.979,69
+52,brtcha1,Brown-tailed Chat,Oenanthe scotocerca,52,1.0,1.0,1.0,6
+53,brubru1,Brubru,Nilaus afer,53,0.971,0.891,0.929,485
+54,brwwar1,Brown Woodland-Warbler,Phylloscopus umbrovirens,54,0.938,0.905,0.921,285
+55,bswdov1,Blue-spotted Wood-Dove,Turtur afer,55,0.936,0.961,0.948,230
+56,btweye2,Brown-throated Wattle-eye,Platysteira cyanea,56,0.954,0.951,0.952,546
+57,bubwar2,Buff-bellied Warbler,Phyllolais pulchella,57,0.918,1.0,0.957,56
+58,butapa1,Buff-throated Apalis,Apalis rufogularis,58,0.973,0.943,0.958,230
+59,cabgre1,Cabanis's Greenbul,Phyllastrephus cabanisi,59,0.971,0.935,0.953,217
+60,carcha1,Cape Robin-Chat,Cossypha caffra,60,0.971,0.968,0.969,1362
+61,carwoo1,Cardinal Woodpecker,Chloropicus fuscescens,61,0.896,0.877,0.886,324
+62,categr,Cattle Egret,Bubulcus ibis,62,0.963,0.97,0.966,1272
+63,ccbeat1,Cinnamon-chested Bee-eater,Merops oreobates,63,0.941,0.98,0.96,98
+64,chespa1,Chestnut Sparrow,Passer eminibey,64,1.0,1.0,1.0,35
+65,chewea1,Chestnut Weaver,Ploceus rubiginosus,65,1.0,1.0,1.0,50
+66,chibat1,Chinspot Batis,Batis molitor,66,0.928,0.931,0.93,583
+67,chtapa3,Chestnut-throated Apalis,Apalis porphyrolaema,67,0.946,0.978,0.962,179
+68,chucis1,Chubb's Cisticola,Cisticola chubbi,68,0.964,0.985,0.975,137
+69,cibwar1,Cinnamon Bracken-Warbler,Bradypterus cinnamomeus,69,0.976,0.974,0.975,860
+70,cohmar1,Common House-Martin,Delichon urbicum,70,0.961,0.96,0.96,3363
+71,colsun2,Collared Sunbird,Hedydipna collaris,71,0.973,0.975,0.974,1400
+72,combul2,Common Bulbul,Pycnonotus barbatus,72,0.944,0.965,0.954,2620
+73,combuz1,Common Buzzard,Buteo buteo,73,0.957,0.974,0.966,4232
+74,comsan,Common Sandpiper,Actitis hypoleucos,74,0.951,0.976,0.963,2803
+75,crefra2,Crested Francolin,Ortygornis sephaena,75,1.0,1.0,1.0,9
+76,crheag1,Crowned Eagle,Stephanoaetus coronatus,76,0.912,0.951,0.931,185
+77,crohor1,Crowned Hornbill,Lophoceros alboterminatus,77,0.968,0.932,0.95,395
+78,darbar1,D'Arnaud's Barbet,Trachyphonus darnaudii,78,0.978,0.973,0.976,225
+79,darter3,African Darter,Anhinga rufa,79,0.875,1.0,0.933,21
+80,didcuc1,Dideric Cuckoo,Chrysococcyx caprius,80,0.96,0.847,0.9,484
+81,dotbar1,Double-toothed Barbet,Lybius bidentatus,81,1.0,1.0,1.0,8
+82,dutdov1,Dusky Turtle-Dove,Streptopelia lugens,82,0.98,0.98,0.98,49
+83,easmog1,Eastern Mountain Greenbul,Arizelocichla nigriceps,83,0.962,1.0,0.98,75
+84,eaywag1,Western Yellow Wagtail,Motacilla flava,84,0.976,0.972,0.974,3468
+85,edcsun3,Eastern Double-collared Sunbird,Cinnyris mediocris,85,0.984,1.0,0.992,121
+86,egygoo,Egyptian Goose,Alopochen aegyptiaca,86,0.899,0.957,0.927,992
+87,equaka1,Equatorial Akalat,Sheppardia aequatorialis,87,1.0,1.0,1.0,37
+88,eswdov1,Emerald-spotted Wood-Dove,Turtur chalcospilos,88,0.978,0.849,0.909,470
+89,eubeat1,European Bee-eater,Merops apiaster,89,0.988,0.975,0.981,3583
+90,fatrav1,Fan-tailed Raven,Corvus rhipidurus,90,0.975,0.975,0.975,121
+91,fatwid1,Fan-tailed Widowbird,Euplectes axillaris,91,1.0,1.0,1.0,17
+92,fislov1,Fischer's Lovebird,Agapornis fischeri,92,0.929,1.0,0.963,65
+93,fotdro5,Fork-tailed Drongo,Dicrurus adsimilis,93,0.949,0.957,0.953,1270
+94,gabgos2,Gabar Goshawk,Micronisus gabar,94,0.983,0.936,0.959,314
+95,gargan,Garganey,Spatula querquedula,95,0.933,0.927,0.93,657
+96,gbesta1,Greater Blue-eared Starling,Lamprotornis chalybaeus,96,0.944,0.867,0.904,368
+97,gnbcam2,Gray-backed Camaroptera,Camaroptera brevicaudata,97,0.955,0.963,0.959,1666
+98,gnhsun1,Green-headed Sunbird,Cyanomitra verticalis,98,0.961,0.961,0.961,152
+99,gobbun1,Golden-breasted Bunting,Emberiza flaviventris,99,0.953,0.946,0.949,643
+100,gobsta5,Golden-breasted Starling,Lamprotornis regius,100,1.0,1.0,1.0,19
+101,gobwea1,Golden-backed Weaver,Ploceus jacksoni,101,0.977,1.0,0.988,42
+102,golher1,Goliath Heron,Ardea goliath,102,1.0,1.0,1.0,3
+103,grbcam1,Green-backed Camaroptera,Camaroptera brachyura,103,0.981,0.972,0.976,743
+104,grccra1,Gray Crowned-Crane,Balearica regulorum,104,0.979,1.0,0.989,92
+105,grecor,Great Cormorant,Phalacrocorax carbo,105,0.926,0.956,0.941,1036
+106,greegr,Great Egret,Ardea alba,106,0.942,0.939,0.94,949
+107,grewoo2,Green Woodhoopoe,Phoeniculus purpureus,107,0.953,0.954,0.953,781
+108,grwpyt1,Green-winged Pytilia,Pytilia melba,108,0.962,0.969,0.966,131
+109,gryapa1,Gray Apalis,Apalis cinerea,109,0.931,0.994,0.961,162
+110,grywrw1,Gray Wren-Warbler,Calamonastes simplex,110,1.0,1.0,1.0,137
+111,gybfis1,Gray-backed Fiscal,Lanius excubitoroides,111,0.957,1.0,0.978,90
+112,gycwar3,Gray-capped Warbler,Eminia lepida,112,0.991,0.927,0.958,371
+113,gyhbus1,Gray-headed Bushshrike,Malaconotus blanchoti,113,0.983,0.969,0.976,609
+114,gyhkin1,Gray-headed Kingfisher,Halcyon leucocephala,114,0.941,0.916,0.928,261
+115,gyhneg1,Gray-headed Nigrita,Nigrita canicapillus,115,0.914,0.992,0.951,118
+116,gyhspa1,Northern Gray-headed Sparrow,Passer griseus,116,0.975,0.92,0.947,389
+117,gytbar1,Gray-throated Barbet,Gymnobucco bonapartei,117,0.907,1.0,0.951,39
+118,hadibi1,Hadada Ibis,Bostrychia hagedash,118,0.952,0.965,0.958,777
+119,hamerk1,Hamerkop,Scopus umbretta,119,0.968,0.992,0.98,123
+120,hartur1,Hartlaub's Turaco,Tauraco hartlaubi,120,0.98,0.99,0.985,101
+121,helgui,Helmeted Guineafowl,Numida meleagris,121,0.966,0.892,0.928,452
+122,hipbab1,Hinde's Pied-Babbler,Turdoides hindei,122,0.988,0.975,0.981,81
+123,hoopoe,Eurasian Hoopoe,Upupa epops,123,0.98,0.978,0.979,3941
+124,huncis1,Hunter's Cisticola,Cisticola hunteri,124,0.952,1.0,0.976,80
+125,hunsun2,Hunter's Sunbird,Chalcomitra hunteri,125,0.955,1.0,0.977,42
+126,joygre1,Joyful Greenbul,Chlorocichla laetissima,126,1.0,1.0,1.0,32
+127,kerspa2,Kenya Rufous Sparrow,Passer rufocinctus,127,0.957,0.967,0.962,275
+128,klacuc1,Klaas's Cuckoo,Chrysococcyx klaas,128,0.937,0.844,0.888,456
+129,kvbsun1,Eastern Violet-backed Sunbird,Anthreptes orientalis,129,0.939,1.0,0.968,46
+130,laudov1,Laughing Dove,Streptopelia senegalensis,130,0.944,0.96,0.952,828
+131,lawgol,Lawrence's Goldfinch,Spinus lawrencei,131,0.971,0.972,0.971,816
+132,lesmaw1,Lesser Masked-Weaver,Ploceus intermedius,132,0.976,0.984,0.98,122
+133,lessts1,Lesser Striped Swallow,Cecropis abyssinica,133,0.99,0.932,0.96,205
+134,libeat1,Little Bee-eater,Merops pusillus,134,0.918,0.957,0.938,141
+135,litegr,Little Egret,Egretta garzetta,135,0.954,0.956,0.955,1744
+136,litswi1,Little Swift,Apus affinis,136,0.986,0.98,0.983,563
+137,litwea1,Little Weaver,Ploceus luteolus,137,0.922,1.0,0.96,95
+138,loceag1,Long-crested Eagle,Lophaetus occipitalis,138,0.935,0.963,0.949,135
+139,lotcor1,Long-tailed Cormorant,Microcarbo africanus,139,1.0,1.0,1.0,7
+140,lotlap1,Long-toed Lapwing,Vanellus crassirostris,140,1.0,1.0,1.0,5
+141,luebus1,Lühder's Bushshrike,Laniarius luehderi,141,0.965,1.0,0.982,139
+142,mabeat1,Madagascar Bee-eater,Merops superciliosus,142,0.925,1.0,0.961,99
+143,macshr1,Mackinnon's Shrike,Lanius mackinnoni,143,0.97,1.0,0.985,64
+144,malkin1,Malachite Kingfisher,Corythornis cristatus,144,0.959,1.0,0.979,70
+145,marsto1,Marabou Stork,Leptoptilos crumenifer,145,0.974,1.0,0.987,38
+146,marsun2,Mariqua Sunbird,Cinnyris mariquensis,146,0.965,0.925,0.945,295
+147,mcptit1,Mouse-colored Penduline-Tit,Anthoscopus musculus,147,0.974,0.987,0.98,75
+148,meypar1,Meyer's Parrot,Poicephalus meyeri,148,0.986,0.959,0.972,217
+149,moccha1,Mocking Cliff-Chat,Thamnolaea cinnamomeiventris,149,0.958,0.844,0.898,379
+150,mouwag1,Mountain Wagtail,Motacilla clara,150,0.988,0.983,0.986,242
+151,ndcsun2,Northern Double-collared Sunbird,Cinnyris reichenowi,151,0.953,0.948,0.951,173
+152,nobfly1,Northern Black-Flycatcher,Melaenornis edolioides,152,0.983,0.977,0.98,174
+153,norbro1,Northern Brownbul,Phyllastrephus strepitans,153,0.986,0.979,0.982,143
+154,norcro1,Northern Crombec,Sylvietta brachyura,154,0.968,0.958,0.963,190
+155,norfis1,Northern Fiscal,Lanius humeralis,155,0.993,0.986,0.989,140
+156,norpuf1,Northern Puffback,Dryoscopus gambensis,156,0.98,0.98,0.98,153
+157,nubwoo1,Nubian Woodpecker,Campethera nubica,157,0.959,1.0,0.979,94
+158,pabspa1,Parrot-billed Sparrow,Passer gongonensis,158,0.978,1.0,0.989,44
+159,palfly2,Pale Flycatcher,Agricola pallidus,159,0.987,1.0,0.994,78
+160,palpri1,Pale Prinia,Prinia somalica,160,1.0,1.0,1.0,22
+161,piecro1,Pied Crow,Corvus albus,161,0.952,0.943,0.948,528
+162,piekin1,Pied Kingfisher,Ceryle rudis,162,0.907,0.943,0.924,609
+163,pitwhy,Pin-tailed Whydah,Vidua macroura,163,0.955,0.887,0.92,362
+164,purgre2,Purple Grenadier,Granatina ianthinogaster,164,1.0,1.0,1.0,38
+165,pygbat1,Pygmy Batis,Batis perkeo,165,1.0,1.0,1.0,100
+166,quailf1,Quailfinch,Ortygospiza atricollis,166,0.946,0.946,0.946,204
+167,ratcis1,Rattling Cisticola,Cisticola chiniana,167,0.948,0.96,0.954,1102
+168,raybar1,Red-and-yellow Barbet,Trachyphonus erythrocephalus,168,1.0,1.0,1.0,92
+169,rbsrob1,Red-backed Scrub-Robin,Cercotrichas leucophrys,169,0.955,0.983,0.969,2390
+170,rebfir2,Red-billed Firefinch,Lagonosticta senegala,170,0.973,0.901,0.935,322
+171,rebhor1,Northern Red-billed Hornbill,Tockus erythrorhynchus,171,0.978,0.948,0.962,230
+172,reboxp1,Red-billed Oxpecker,Buphagus erythrorynchus,172,0.976,0.984,0.98,126
+173,reccor,Red-cheeked Cordonbleu,Uraeginthus bengalus,173,0.952,0.904,0.927,332
+174,reccuc1,Red-chested Cuckoo,Cuculus solitarius,174,0.981,0.987,0.984,871
+175,reedov1,Red-eyed Dove,Streptopelia semitorquata,175,0.955,0.816,0.88,412
+176,refbar2,Red-fronted Barbet,Tricholaema diademata,176,0.985,1.0,0.992,64
+177,refcro1,Red-faced Crombec,Sylvietta whytii,177,0.976,0.907,0.94,270
+178,reftin1,Red-fronted Tinkerbird,Pogoniulus pusillus,178,0.985,0.942,0.963,359
+179,refwar2,Red-fronted Prinia,Prinia rufifrons,179,0.97,1.0,0.985,65
+180,rehblu1,Red-headed Bluebill,Spermophaga ruficapilla,180,1.0,1.0,1.0,5
+181,rehwea1,Red-headed Weaver,Anaplectes rubriceps,181,0.977,1.0,0.988,42
+182,reisee2,Reichenow's Seedeater,Crithagra reichenowi,182,0.967,0.948,0.958,155
+183,rerswa1,Red-rumped Swallow,Cecropis daurica,183,0.945,0.951,0.948,1430
+184,rewsta1,Red-winged Starling,Onychognathus morio,184,0.973,0.937,0.955,191
+185,rindov,Ring-necked Dove,Streptopelia capicola,185,0.947,0.975,0.961,729
+186,rocmar2,Rock Martin,Ptyonoprogne fuligula,186,0.987,0.981,0.984,158
+187,rostur1,Ross's Turaco,Musophaga rossae,187,0.933,1.0,0.966,42
+188,ruegls1,Rüppell's Starling,Lamprotornis purpuroptera,188,0.918,0.927,0.923,315
+189,rufcha2,Rufous Chatterer,Argya rubiginosa,189,1.0,1.0,1.0,28
+190,sacibi2,African Sacred Ibis,Threskiornis aethiopicus,190,0.926,1.0,0.962,25
+191,sccsun2,Scarlet-chested Sunbird,Chalcomitra senegalensis,191,0.948,0.946,0.947,540
+192,scrcha1,Snowy-crowned Robin-Chat,Cossypha niveicapilla,192,0.982,0.956,0.969,227
+193,scthon1,Scaly-throated Honeyguide,Indicator variegatus,193,0.97,0.965,0.967,200
+194,shesta1,Shelley's Starling,Lamprotornis shelleyi,194,0.969,1.0,0.984,31
+195,sichor1,Silvery-cheeked Hornbill,Bycanistes brevis,195,0.926,0.923,0.925,326
+196,sincis1,Singing Cisticola,Cisticola cantans,196,0.934,0.867,0.899,391
+197,slbgre1,Slender-billed Greenbul,Stelgidillas gracilirostris,197,0.98,0.986,0.983,147
+198,slcbou1,Slate-colored Boubou,Laniarius funebris,198,0.97,0.902,0.935,327
+199,sltnig1,Slender-tailed Nightjar,Caprimulgus clarus,199,0.996,0.981,0.988,257
+200,sobfly1,Southern Black-Flycatcher,Melaenornis pammelaina,200,0.985,0.993,0.989,136
+201,somgre1,Sombre Greenbul,Andropadus importunus,201,0.958,0.972,0.965,1798
+202,somtit4,Somali Tit,Melaniparus thruppi,202,0.968,0.992,0.98,121
+203,soucit1,Southern Citril,Crithagra hyposticta,203,0.987,0.987,0.987,156
+204,soufis1,Southern Fiscal,Lanius collaris,204,0.969,0.885,0.925,391
+205,spemou2,Speckled Mousebird,Colius striatus,205,0.972,0.915,0.943,224
+206,spepig1,Speckled Pigeon,Columba guinea,206,0.974,0.905,0.938,252
+207,spewea1,Spectacled Weaver,Ploceus ocularis,207,0.976,1.0,0.988,122
+208,spfbar1,Spot-flanked Barbet,Tricholaema lacrymosa,208,0.953,1.0,0.976,61
+209,spfwea1,Speckle-fronted Weaver,Sporopipes frontalis,209,0.905,1.0,0.95,57
+210,spmthr1,Spotted Morning-Thrush,Cichladusa guttata,210,0.961,0.941,0.951,706
+211,spwlap1,Spur-winged Lapwing,Vanellus spinosus,211,0.957,0.941,0.949,355
+212,squher1,Squacco Heron,Ardeola ralloides,212,0.956,0.985,0.97,132
+213,strher,Striated Heron,Butorides striata,213,0.935,0.856,0.894,320
+214,strsee1,Streaky Seedeater,Crithagra striolata,214,0.96,0.934,0.947,229
+215,stusta1,Stuhlmann's Starling,Poeoptera stuhlmanni,215,1.0,1.0,1.0,33
+216,subbus1,Sulphur-breasted Bushshrike,Telophorus sulfureopectus,216,0.95,0.961,0.956,538
+217,supsta1,Superb Starling,Lamprotornis superbus,217,0.954,0.937,0.945,221
+218,tacsun1,Tacazze Sunbird,Nectarinia tacazze,218,1.0,1.0,1.0,36
+219,tafpri1,Tawny-flanked Prinia,Prinia subflava,219,0.948,0.957,0.952,897
+220,tamdov1,Tambourine Dove,Turtur tympanistria,220,0.954,0.957,0.956,960
+221,thrnig1,Thrush Nightingale,Luscinia luscinia,221,0.983,0.982,0.982,7470
+222,trobou1,Tropical Boubou,Laniarius major,222,0.94,0.959,0.95,707
+223,varsun2,Variable Sunbird,Cinnyris venustus,223,0.962,0.943,0.953,723
+224,vibsta2,Violet-backed Starling,Cinnyricinclus leucogaster,224,0.956,0.977,0.967,133
+225,vilwea1,Village Weaver,Ploceus cucullatus,225,0.92,0.962,0.941,797
+226,vimwea1,Vitelline Masked-Weaver,Ploceus vitellinus,226,0.928,0.963,0.945,134
+227,walsta1,Waller's Starling,Onychognathus walleri,227,0.97,0.919,0.944,346
+228,wbgbir1,White-bellied Go-away-bird,Corythaixoides leucogaster,228,0.962,0.962,0.962,159
+229,wbrcha2,White-browed Robin-Chat,Cossypha heuglini,229,0.949,0.958,0.953,1272
+230,wbswea1,White-browed Sparrow-Weaver,Plocepasser mahali,230,0.97,0.94,0.955,617
+231,wfbeat1,White-fronted Bee-eater,Merops bullockoides,231,0.98,0.919,0.948,210
+232,whbcan1,White-bellied Canary,Crithagra dorsostriata,232,0.986,1.0,0.993,70
+233,whbcou1,White-browed Coucal,Centropus superciliosus,233,0.969,0.835,0.897,412
+234,whbcro2,White-browed Crombec,Sylvietta leucophrys,234,1.0,1.0,1.0,36
+235,whbtit5,White-bellied Tit,Melaniparus albiventris,235,0.901,1.0,0.948,118
+236,whbwea1,White-headed Buffalo-Weaver,Dinemellia dinemelli,236,0.953,1.0,0.976,82
+237,whbwhe3,Pale White-eye,Zosterops flavilateralis,237,0.985,0.948,0.966,211
+238,whcpri2,White-chinned Prinia,Schistolais leucopogon,238,0.984,1.0,0.992,60
+239,whctur2,White-crested Turaco,Tauraco leucolophus,239,1.0,1.0,1.0,2
+240,wheslf1,White-eyed Slaty-Flycatcher,Melaenornis fischeri,240,0.955,1.0,0.977,105
+241,whhsaw1,White-headed Sawwing,Psalidoprocne albiceps,241,1.0,1.0,1.0,2
+242,whihel1,White Helmetshrike,Prionops plumatus,242,0.977,1.0,0.988,85
+243,whrshr1,White-rumped Shrike,Eurocephalus ruppelli,243,0.951,1.0,0.975,39
+244,witswa1,Wire-tailed Swallow,Hirundo smithii,244,1.0,1.0,1.0,25
+245,wlwwar,Willow Warbler,Phylloscopus trochilus,245,0.952,0.975,0.963,5400
+246,wookin1,Woodland Kingfisher,Halcyon senegalensis,246,0.975,0.864,0.916,455
+247,woosan,Wood Sandpiper,Tringa glareola,247,0.954,0.963,0.958,2695
+248,wtbeat1,White-throated Bee-eater,Merops albicollis,248,0.972,0.972,0.972,177
+249,yebapa1,Yellow-breasted Apalis,Apalis flavida,249,0.945,0.956,0.95,588
+250,yebbar1,Yellow-billed Barbet,Trachyphonus purpuratus,250,0.979,0.976,0.977,286
+251,yebduc1,Yellow-billed Duck,Anas undulata,251,0.953,1.0,0.976,81
+252,yebere1,Yellow-bellied Eremomela,Eremomela icteropygialis,252,0.944,0.921,0.932,254
+253,yebgre1,Yellow-bellied Greenbul,Chlorocichla flaviventris,253,0.982,0.97,0.976,168
+254,yebsto1,Yellow-billed Stork,Mycteria ibis,254,1.0,1.0,1.0,11
+255,yeccan1,Yellow-crowned Canary,Serinus flavivertex,255,0.989,1.0,0.995,91
+256,yefcan,Yellow-fronted Canary,Crithagra mozambica,256,0.922,0.945,0.934,550
+257,yelbis1,Yellow Bishop,Euplectes capensis,257,0.983,0.991,0.987,114
+258,yenspu1,Yellow-necked Francolin,Pternistis leucoscepus,258,0.957,1.0,0.978,45
+259,yertin1,Yellow-rumped Tinkerbird,Pogoniulus bilineatus,259,0.976,0.978,0.977,942
+260,yesbar1,Yellow-spotted Barbet,Buccanodon duchaillui,260,0.967,0.992,0.979,236
+261,yespet1,Yellow-spotted Bush Sparrow,Gymnoris pyrgita,261,0.975,1.0,0.988,79
+262,yetgre1,Yellow-throated Greenbul,Atimastillas flavicollis,262,0.943,1.0,0.97,115
+263,yewgre1,Yellow-whiskered Greenbul,Eurillas latirostris,263,0.951,0.975,0.963,888
+264,,,,accuracy,,,0.959,124490
+265,,,,macro avg,0.964,0.965,0.964,124490
+266,,,,weighted avg,0.959,0.959,0.958,124490

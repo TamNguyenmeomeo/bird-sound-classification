@@ -1,0 +1,113 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are written by a python script, but may be useful to exclude
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nosetests
+.readme_assets/
+.pytest_cache/
+venv/
+.venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# celery beat
+celerybeat-schedule
+
+# SageMath Parsed Files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# VS Code settings
+.vscode/
+
+# Local history
+.history/
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project-specific exclusions (Ignore large files to prevent GitHub push errors)
+*.zip
+*.tar
+*.gz
+*.rar
+*.msi
+*.h5
+*.weights.h5
+__MACOSX/
+
+# Exclude large references and raw datasets in the research folder
+Zip/ĐATN/
+Zip/Main/weights_EffNetB7_LSTM.weights.h5
+Zip/Main/*.h5
+
+# Keep the report docx but ignore temp locking files
+~$*.docx
+
+# Non-essential research documents and temporary notes
+*.docx
+*.pptx
+journal.pone.0305708.pdf
+Note_Ref.txt
+Overview.txt
+Zip/DATN_21207215_NguyenThanhTam.pdf
